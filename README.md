@@ -122,4 +122,8 @@ $\color{#86C1B3}{\text{OH MY?? TYSM ANDRE (@andreslopper) yippeeeeee!!}}$
 <img width="1151" height="1096" alt="VAIZ" src="https://github.com/user-attachments/assets/fadf7e37-4916-4938-ad99-2665c84ebbf0" />
 
 $\color{#86C1B3}{\text{my sona bunny!! 👀👀 tysm Lily!! (@Lily2Love)}}$
+
+<img width="1840" height="3264" alt="IMG_20261211_164845" src="https://github.com/user-attachments/assets/866838db-346a-4025-bde3-e245f68214b8" />
+
+$\color{#86C1B3}{\text{I bite my sona so femboy my goat... Liliana 🥰🤌 (@HerWordKill)}}$
  </details>
