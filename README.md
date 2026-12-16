@@ -52,7 +52,7 @@ $\color{#86C1B3}{\text{ pizzaguy ㅤ,ㅤ guest1337 ㅤ,ㅤ noctis ㅤ,ㅤ cloud 
 [<img alt="moe moeee kyun kyunnnn" src="https://i.postimg.cc/9QWy2LDK/Khong-Co-Tieu-De111-20261124190353.png" />](https://pronouns.cc/@nikamokochi)
 
 [<img alt="coding suck ASS" src="https://i.postimg.cc/cCy8bhqh/Khong-Co-Tieu-De112-20261124190409.png" />
-](https://pizzanika.straw.page/)
+](https://nikamokochi.straw.page/)
 
 [<img alt="youre a fucking chud nika" src="https://i.postimg.cc/j5V5xj8S/Khong-Co-Tieu-De113-20261124190424.png" />
 ](https://nikamokochi.atabook.org/) 
