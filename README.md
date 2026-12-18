@@ -44,7 +44,7 @@ $\color{#86C1B3}{\text{ bisexㅤ+ㅤlesbo ㅤㅤㅤㅤㅤ demigirl ㅤ+ㅤgender
 
 <img align="right" src="https://i.postimg.cc/1Xxp1JQr/Khong-Co-Tieu-De104-20261121101413-gradient-map-custom-(1).png" alt="image" />
 
-$\color{#86C1B3}{\text{ pizzaguy ㅤ,ㅤ guest1337 ㅤ,ㅤ noctis ㅤ,ㅤ cloud ㅤㅤㅤyume♡ }}$
+$\color{#86C1B3}{\text{ pizzaguy ㅤ,ㅤ guest1337 ㅤ,ㅤ noctis ㅤ,ㅤ rocket ㅤㅤㅤyume♡ }}$
 
 <details><summary>$\color{#D69560}{\text{ social ㅤㅤㅤlinks ㅤㅤㅤ! }}$</summary>
 
