@@ -23,7 +23,9 @@ Here are some ideas to get you started:
 
 ![GitHub Views](https://views.igorkowalczyk.dev/api/badge/NikaMokochi?label=Pizza+for+you+yayayayyy&labelColor=746EE1&color=C24087)
 
-<img width="2048" height="1536" alt="Không Có Tiêu Đề1240_20261222205301" src="https://github.com/user-attachments/assets/84484b56-9389-4936-8381-fb2623b7b6c3" />
+<img width="2048" height="322" alt="Không Có Tiêu Đề1240_20261222205455" src="https://github.com/user-attachments/assets/ee86ff1b-5514-4201-ba1e-6e4589b8b532" />
+
+<img width="2048" height="1175" alt="Không Có Tiêu Đề1240_20261222205301" src="https://github.com/user-attachments/assets/67fd5ad8-2d44-4a87-b88e-b7bbecc8d2ae" />
 
 wip!
 
@@ -42,9 +44,11 @@ $\textcolor{#3D2F76}{\text{ and ㅤㅤㅤmore ㅤㅤㅤwithout ㅤㅤㅤgithub �
 
 </details>
 
-<details><summary>🍕 $\color{#746EE1}{\text{nominations}}$ </summary>
+<details><summary>🥮 $\color{#746EE1}{\text{nominations}}$ </summary>
   
 [ponytown-rewards](https://github.com/Ponytown-rewards) ㅤㅤㅤ[bug-town](https://github.com/bug-town) ㅤㅤㅤ[daggerstruckmage](https://github.com/daggerstruckmage) ㅤㅤㅤ[pt-everypony](https://github.com/pt-everypony) ㅤㅤㅤ[pt-of-forsaken](https://github.com/pt-of-forsaken) ㅤㅤㅤ[knox-event](https://github.com/Knox-Event) ㅤㅤㅤ[pt-ship-nominations](https://github.com/pt-ship-nominations) ㅤㅤㅤ[piddlesjet](https://github.com/piddlesjet) ㅤㅤㅤ[pony-town-nominations](https://github.com/pony-town-nominations) ㅤㅤㅤ[pt-walk-of-fame](https://github.com/pt-walk-of-fame) ㅤㅤㅤ[Bunny-town](https://github.com/Bunny-town) ㅤㅤㅤ[pt-fandom](https://github.com/pt-fandom) ㅤㅤㅤ[PIERCE-THE-PONY](https://github.com/pierce-the-pony) ㅤㅤㅤ[marvelous-pt](https://github.com/marvelous-pt) </details>
+
+<img width="2048" height="322" alt="Không Có Tiêu Đề1240_20261222205455" src="https://github.com/user-attachments/assets/ee86ff1b-5514-4201-ba1e-6e4589b8b532" />
 
  <details>
 <summary> $\color{#C24087}{\text{⋆.˚ ☾⭒. thanks gift for me!! ✮⋆˙}}$ </summary><br>
