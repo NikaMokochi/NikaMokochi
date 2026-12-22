@@ -23,20 +23,20 @@ Here are some ideas to get you started:
 
 ![GitHub Views](https://views.igorkowalczyk.dev/api/badge/NikaMokochi?label=Pizza+for+you+yayayayyy&labelColor=746EE1&color=C24087)
 
+<img width="2048" height="1536" alt="Không Có Tiêu Đề1240_20261222205301" src="https://github.com/user-attachments/assets/84484b56-9389-4936-8381-fb2623b7b6c3" />
+
 wip!
 
 <details><summary>$\color{#746EE1}{\text{ social ㅤㅤㅤlinks ㅤㅤㅤ! }}$</summary>
 
 
-[<img alt="moe moeee kyun kyunnnn" src="https://i.postimg.cc/9QWy2LDK/Khong-Co-Tieu-De111-20261124190353.png" />](https://pronouns.cc/@nikamokochi)
+[Pronouns.cc](https://pronouns.cc/@nikamokochi)
 
-[<img alt="coding suck ASS" src="https://i.postimg.cc/cCy8bhqh/Khong-Co-Tieu-De112-20261124190409.png" />
-](https://nikamokochi.straw.page/)
+[StrawPage](https://nikamokochi.straw.page/)
 
-[<img alt="youre a fucking chud nika" src="https://i.postimg.cc/j5V5xj8S/Khong-Co-Tieu-De113-20261124190424.png" />
-](https://nikamokochi.atabook.org/) 
+[Atabook](https://nikamokochi.atabook.org/) 
 
-[<img alt="fat little chud" src="https://i.postimg.cc/WzNJV33F/Khong-Co-Tieu-De114-20261124193225.png" />](https://guns.lol/nikamokochi)
+[Guns.lol](https://guns.lol/nikamokochi)
 
 </details>
 
