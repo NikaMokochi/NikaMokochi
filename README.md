@@ -30,13 +30,7 @@ wip!
 <details><summary>$\color{#746EE1}{\text{ social ㅤㅤㅤlinks ㅤㅤㅤ! }}$</summary>
 
 
-[Pronouns.cc](https://pronouns.cc/@nikamokochi)
-
-[StrawPage](https://nikamokochi.straw.page/)
-
-[Atabook](https://nikamokochi.atabook.org/) 
-
-[Guns.lol](https://guns.lol/nikamokochi)
+[Pronouns.cc](https://pronouns.cc/@nikamokochi)       [StrawPage](https://nikamokochi.straw.page/)       [Atabook](https://nikamokochi.atabook.org/)       [Guns.lol](https://guns.lol/nikamokochi)
 
 </details>
 
