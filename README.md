@@ -27,7 +27,7 @@ Here are some ideas to get you started:
 
 <img width="2048" height="1175" alt="Không Có Tiêu Đề1240_20261222205301" src="https://github.com/user-attachments/assets/67fd5ad8-2d44-4a87-b88e-b7bbecc8d2ae" />
 
-wip!
+<img width="2048" height="1259" alt="Không Có Tiêu Đề1240_20261222204919" src="https://github.com/user-attachments/assets/a4a165a3-7840-4d03-a284-88820f3a6433" />
 
 <details><summary>$\color{#746EE1}{\text{ social ㅤㅤㅤlinks ㅤㅤㅤ! }}$</summary>
 
