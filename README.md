@@ -18,10 +18,10 @@ Here are some ideas to get you started:
 <div align="center">
 
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=๋࣭⭑+welcome!;๋࣭⭑+please+you+sign+my+ata+and+sp!;๋࣭⭑+cough+okay+bye...;๋࣭⭑+have+a+nice+day!;๋࣭⭑+oh+ofc+free+c*h!&color=746EE1)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=๋࣭⭑+welcome+to+Quadratum!;๋࣭⭑+please+you+sign+my+ata+and+sp!;๋࣭⭑+cough+okay+bye...;๋࣭⭑+have+a+nice+day!;๋࣭⭑+oh+ofc+free+c*h!&color=746EE1)](https://git.io/typing-svg)
 
 
-![GitHub Views](https://views.igorkowalczyk.dev/api/badge/NikaMokochi?label=Pizza+for+you+yayayayyy&labelColor=746EE1&color=C24087)
+![GitHub Views](https://views.igorkowalczyk.dev/api/badge/NikaMokochi?label=please+save+her+don't+leave&labelColor=746EE1&color=C24087)
 
 <img width="2048" height="322" alt="Không Có Tiêu Đề1240_20261222205455" src="https://github.com/user-attachments/assets/ee86ff1b-5514-4201-ba1e-6e4589b8b532" />
 
