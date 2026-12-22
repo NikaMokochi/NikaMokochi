@@ -48,22 +48,9 @@ $\textcolor{#3D2F76}{\text{ and ㅤㅤㅤmore ㅤㅤㅤwithout ㅤㅤㅤgithub �
 
 </details>
 
-<p align="center">
-  <img src="https://i.postimg.cc/T2bZGgCd/Khong-Co-Tieu-De109-20261124155701.png">
-</p>
-
-<img align="left" src="https://i.postimg.cc/G28c6Tvj/Khong-Co-Tieu-De102-20261121100723-gradient-map-custom-(1).png" alt="image" />
-
 <details><summary>🍕 $\color{#746EE1}{\text{nominations}}$ </summary>
   
 [ponytown-rewards](https://github.com/Ponytown-rewards) ㅤㅤㅤ[bug-town](https://github.com/bug-town) ㅤㅤㅤ[daggerstruckmage](https://github.com/daggerstruckmage) ㅤㅤㅤ[pt-everypony](https://github.com/pt-everypony) ㅤㅤㅤ[pt-of-forsaken](https://github.com/pt-of-forsaken) ㅤㅤㅤ[knox-event](https://github.com/Knox-Event) ㅤㅤㅤ[pt-ship-nominations](https://github.com/pt-ship-nominations) ㅤㅤㅤ[piddlesjet](https://github.com/piddlesjet) ㅤㅤㅤ[pony-town-nominations](https://github.com/pony-town-nominations) ㅤㅤㅤ[pt-walk-of-fame](https://github.com/pt-walk-of-fame) ㅤㅤㅤ[Bunny-town](https://github.com/Bunny-town) ㅤㅤㅤ[pt-fandom](https://github.com/pt-fandom) ㅤㅤㅤ[PIERCE-THE-PONY](https://github.com/pierce-the-pony) ㅤㅤㅤ[marvelous-pt](https://github.com/marvelous-pt) </details>
-
-<p align="center">
-  <img src="https://i.postimg.cc/T2bZGgCd/Khong-Co-Tieu-De109-20261124155701.png">
-</p>
-
-$\color{#F9D182}{\text{made by}}$ [@andreslopper](https://github.com/andreslopper) $\color{#F9D182}{\text{!!}}$
-
 
  <details>
 <summary> $\color{#C24087}{\text{⋆.˚ ☾⭒. thanks gift for me!! ✮⋆˙}}$ </summary><br>
