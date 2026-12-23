@@ -50,6 +50,10 @@ $\textcolor{#3D2F76}{\text{ and ㅤㅤㅤmore ㅤㅤㅤwithout ㅤㅤㅤgithub �
 
 <img width="2048" height="322" alt="Không Có Tiêu Đề1240_20261222205455" src="https://github.com/user-attachments/assets/ee86ff1b-5514-4201-ba1e-6e4589b8b532" />
 
+<img width="2048" height="1536" alt="Không Có Tiêu Đề1240_20261222210445" src="https://github.com/user-attachments/assets/33ab1705-bac1-4854-b0ca-5fffb6a28066" />
+
+<img width="2048" height="322" alt="Không Có Tiêu Đề1240_20261222205455" src="https://github.com/user-attachments/assets/ee86ff1b-5514-4201-ba1e-6e4589b8b532" />
+
  <details>
 <summary> $\color{#C24087}{\text{⋆.˚ ☾⭒. thanks gift for me!! ✮⋆˙}}$ </summary><br>
 
