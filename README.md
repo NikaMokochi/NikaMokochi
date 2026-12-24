@@ -95,5 +95,3 @@ $\color{#3D2F76}{\text{my sona bunny!! 👀👀 tysm Lily!! (@Lily2Love)}}$
 
 $\color{#3D2F76}{\text{I bite my sona so femboy my goat... Liliana 🥰🤌 (@HerWordKill)}}$
  </details>
-
-okay... Lyold can check my read sp ok.... https://sorryforlyold.straw.page
